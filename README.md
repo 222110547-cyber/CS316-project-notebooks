@@ -24,6 +24,8 @@ Particulate matter (PM) is the catch-all term for the microscopic solid and liqu
 
 **Random Forest.** After merging the state datasets into one dataframe, I trained a Random Forest Regressor to rank the three variables. Relative humidity came out on top with close to half the model's total feature importance.
 
+<img width="790" height="490" alt="Image" src="https://github.com/user-attachments/assets/08d1ee70-99d7-4e86-b2b8-a56177232bb6" />
+
 The physical intuition is simple enough: moisture helps pull coarse particles out of the air, while heat dries everything out and kicks dust back up.
 
 ## Repo layout
